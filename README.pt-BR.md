@@ -2,7 +2,7 @@
 
 <p align="left">
   <img alt="Status" src="https://img.shields.io/badge/status-ativo-2ea44f?style=flat">
-  <img alt="Versão" src="https://img.shields.io/badge/versão-v1.0.3-blue?style=flat">
+  <img alt="Versão" src="https://img.shields.io/badge/versão-v1.0.4-blue?style=flat">
   <img alt="Licença" src="https://img.shields.io/badge/licença-uso%20acadêmico-lightgrey?style=flat">
   <img alt="Formato" src="https://img.shields.io/badge/formato-.xlsx-217346?style=flat&logo=microsoftexcel&logoColor=white">
   <a href="https://doi.org/10.5281/zenodo.24687435"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24687435.svg"></a>
@@ -253,13 +253,17 @@ O framework opera­cionaliza, entre outros, os seguintes modelos citados no arti
 - **17 fatores humanos em cibersegurança** (Rohan et al., 2021) — fundamentam os critérios do prisma Psicológico.
 - **NIST SP 800-53 Rev. 5** e **LGPD (Lei nº 13.709/2018)** — fundamentam o quarto prisma de Governança.
 
-## 🔬 Rigor Científico, Escopo e Trabalhos Futuros (v1.0.3)
+## 🔬 Rigor Científico, Escopo e Trabalhos Futuros (v1.0.4)
 
-Este framework foi projetado seguindo um processo metodológico rigoroso de síntese da literatura de fatores humanos em cibersegurança. Como um projeto científico de código aberto (Open Science) em sua versão inicial (v1.0.3), seu escopo de aplicação está delimitado pelos seguintes parâmetros acadêmicos, os quais já estão sendo endereçados em nosso roadmap de pesquisa:
+Este framework foi projetado seguindo um processo metodológico rigoroso de síntese da literatura de fatores humanos em cibersegurança. Como um projeto científico de código aberto (Open Science) em sua versão inicial (v1.0.4), seu escopo de aplicação está delimitado pelos seguintes parâmetros acadêmicos, os quais já estão sendo endereçados em nosso roadmap de pesquisa:
 
 1. **Validação e Calibração de Pesos**: A atribuição atual de pesos ($w_i$) reflete a síntese qualitativa e teórica dos autores baseada na literatura revisada. Testes empíricos em larga escala e painéis de especialistas (Método Delphi) estão planejados para refinamento e calibração estatística desses coeficientes.
 2. **Representatividade da Literatura**: A base conceitual do framework priorizou periódicos e conferências internacionais indexadas de alta relevância (predominantemente de escopo ocidental). Expansões futuras mapearão nuances culturais e comportamentais específicas de infraestruturas críticas do Sul Global.
 3. **Análise de Causalidade**: O instrumento atual fornece um diagnóstico fotográfico (ponto no tempo) da maturidade. Estudos longitudinais futuros são necessários para estabelecer correlações causais de longo prazo entre a evolução do Índice Geral de Maturidade ($I_{mat}$) e a redução de incidentes reais.
+
+## 🧪 Experimentos *(novo na v1.0.4)*
+
+A pasta [`experimentos/privacidade-diferencial/`](experimentos/privacidade-diferencial/) reúne o código e os resultados brutos do artigo *"Privacidade diferencial na análise de risco cibernético individual: utilidade, vazamento e proteção por pessoa"* (K. J. O. Santos, PPEE/UnB, 2026). Um gerador sintético de telemetria usuário-mês, organizado pelos prismas do framework (Psicológico, Organizacional, Design) e por um prisma Técnico/telemetria, é usado para avaliar modelos de risco treinados com privacidade diferencial (diffprivlib, DP-SGD), vazamento por inferência de pertencimento, minimização de dados e privacidade por pessoa. **Todos os dados são sintéticos**; todos os scripts usam sementes fixas. Veja o README da pasta para reproduzir.
 
 ## 📌 Citação e Preservação de Longo Prazo
 

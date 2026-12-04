@@ -1,0 +1,21 @@
+comparacao,metrica,media_a,media_b,dif,n,p,p_holm
+E1 RL sem PD vs RL eps=8.0,AUC-PR,0.2698,0.2652,0.0045,10,0.0098,0.0391
+E1 RL sem PD vs RL eps=4.0,AUC-PR,0.2698,0.2384,0.0314,10,0.002,0.0391
+E1 RL sem PD vs RL eps=1.0,AUC-PR,0.2698,0.1126,0.1571,10,0.002,0.0391
+E1 RL vs RF privados eps=8.0,AUC-PR,0.2652,0.126,0.1392,10,0.002,0.0391
+E1 RL vs NB privados eps=8.0,AUC-PR,0.2652,0.149,0.1163,10,0.002,0.0391
+E1 RL vs RF privados eps=4.0,AUC-PR,0.2384,0.1261,0.1123,10,0.002,0.0391
+E1 RL vs NB privados eps=4.0,AUC-PR,0.2384,0.1469,0.0915,10,0.002,0.0391
+E1b RF 50x6 sem PD vs RF 50x6 eps=8,AUC-PR,0.2498,0.126,0.1237,10,0.002,0.0391
+E1b RF 50x6 vs RF 100 sem PD,AUC-PR,0.2498,0.2215,0.0283,10,0.002,0.0391
+"E3 d=16 vs d=64, eps=4",auc_roc,0.7744,0.6172,0.1572,10,0.002,0.0391
+"E3 d=16 vs d=64, sem PD",auc_roc,0.7926,0.7875,0.0051,10,0.002,0.0391
+"E3 d=16 vs d=64, eps=4",auc_pr,0.2384,0.0828,0.1556,10,0.002,0.0391
+"E3 d=16 vs d=64, sem PD",auc_pr,0.2698,0.2621,0.0077,10,0.002,0.0391
+P1 RF eps=inf: aleatoria vs agrupada,AUC-PR,0.2103,0.1932,0.0171,10,0.0039,0.0391
+P1 RFc eps=inf: aleatoria vs agrupada,AUC-PR,0.2252,0.225,0.0002,10,0.8457,0.8457
+P1 RL eps=inf: aleatoria vs agrupada,AUC-PR,0.2286,0.2439,-0.0153,10,0.0039,0.0391
+P1 RL eps=8.0: aleatoria vs agrupada,AUC-PR,0.2212,0.2372,-0.016,10,0.002,0.0391
+P2 RL eps_p=8: k=1 vs k=12,AUC-PR,0.1206,0.0831,0.0374,10,0.002,0.0391
+P2 RL sem PD vs eps_p=8 k=1,AUC-PR,0.2439,0.1206,0.1233,10,0.002,0.0391
+P3 RF sem PD vs acaso,AUC ataque,0.7573,0.5,0.2573,10,0.002,0.0391
