@@ -5,7 +5,7 @@
   <img alt="Versión" src="https://img.shields.io/badge/versión-v1.0.4-blue?style=flat">
   <img alt="Licencia" src="https://img.shields.io/badge/licencia-uso%20académico-lightgrey?style=flat">
   <img alt="Formato" src="https://img.shields.io/badge/formato-.xlsx-217346?style=flat&logo=microsoftexcel&logoColor=white">
-  <a href="https://doi.org/10.5281/zenodo.24687435"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24687435.svg"></a>
+  <a href="https://doi.org/10.5281/zenodo.24830474"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24830474.svg"></a>
 </p>
 
 <p align="left">
@@ -269,9 +269,9 @@ La carpeta [`experimentos/privacidade-diferencial/`](experimentos/privacidade-di
 
 Este repositorio está versionado y archivado permanentemente en **[Zenodo](https://zenodo.org)** (gratuito, respaldado por el CERN), que genera un **DOI** estable para cada release — a diferencia de un enlace común de GitHub, un DOI no puede moverse, renombrarse ni eliminarse, lo que lo convierte en la referencia adecuada para la sección de metodología de un artículo.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24687435.svg)](https://doi.org/10.5281/zenodo.24687435)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24830474.svg)](https://doi.org/10.5281/zenodo.24830474)
 
-> **DOI:** [10.5281/zenodo.24687435](https://doi.org/10.5281/zenodo.24687435)
+> **DOI:** [10.5281/zenodo.24830474](https://doi.org/10.5281/zenodo.24830474)
 
 **BibTeX:**
 
@@ -279,8 +279,8 @@ Este repositorio está versionado y archivado permanentemente en **[Zenodo](http
 @software{santos_triaxial_framework,
   author    = {Santos, Karol Jozef Oliveira and Silva, Daniel Alves da and Florindo, Luiz Gustavo Marques},
   title     = {{Triaxial Cybersecurity Maturity Framework}},
-  doi       = {10.5281/zenodo.24687435},
-  url       = {https://doi.org/10.5281/zenodo.24687435}
+  doi       = {10.5281/zenodo.24830474},
+  url       = {https://doi.org/10.5281/zenodo.24830474}
 }
 ```
 
