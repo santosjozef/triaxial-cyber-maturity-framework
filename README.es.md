@@ -2,7 +2,7 @@
 
 <p align="left">
   <img alt="Estado" src="https://img.shields.io/badge/estado-activo-2ea44f?style=flat">
-  <img alt="Versión" src="https://img.shields.io/badge/versión-v1.0.4-blue?style=flat">
+  <img alt="Versión" src="https://img.shields.io/badge/versión-v1.0.5-blue?style=flat">
   <img alt="Licencia" src="https://img.shields.io/badge/licencia-uso%20académico-lightgrey?style=flat">
   <img alt="Formato" src="https://img.shields.io/badge/formato-.xlsx-217346?style=flat&logo=microsoftexcel&logoColor=white">
   <a href="https://doi.org/10.5281/zenodo.24830474"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24830474.svg"></a>
@@ -253,17 +253,25 @@ El framework operacionaliza, entre otros, los siguientes modelos citados en el a
 - **17 factores humanos en ciberseguridad** (Rohan et al., 2021) — fundamentan los criterios del prisma Psicológico.
 - **NIST SP 800-53 Rev. 5** y **LGPD (Ley n.º 13.709/2018)** — fundamentan el cuarto prisma de Gobernanza.
 
-## 🔬 Rigor Científico, Alcance y Trabajo Futuro (v1.0.4)
+## 🔬 Rigor Científico, Alcance y Trabajo Futuro (v1.0.5)
 
-Este framework fue diseñado siguiendo un proceso metodológico riguroso de síntesis de la literatura sobre factores humanos en ciberseguridad. Como un proyecto científico de código abierto (Open Science) en su versión inicial (v1.0.4), su alcance de aplicación está delimitado por los siguientes parámetros académicos, los cuales ya están siendo abordados en nuestra hoja de ruta de investigación:
+Este framework fue diseñado siguiendo un proceso metodológico riguroso de síntesis de la literatura sobre factores humanos en ciberseguridad. Como un proyecto científico de código abierto (Open Science) en su versión inicial (v1.0.5), su alcance de aplicación está delimitado por los siguientes parámetros académicos, los cuales ya están siendo abordados en nuestra hoja de ruta de investigación:
 
 1. **Validación y Calibración de Pesos**: La asignación actual de pesos ($w_i$) refleja la síntesis cualitativa y teórica de los autores basada en la literatura revisada. Se planean pruebas empíricas a gran escala y paneles de expertos (Método Delphi) para refinar y calibrar estadísticamente estos coeficientes.
 2. **Representatividad de la Literatura**: La base conceptual del framework priorizó revistas y conferencias internacionales indexadas de alta relevancia (predominantemente de alcance occidental). Futuras expansiones mapearán matices culturales y de comportamiento específicos de infraestructuras críticas del Sur Global.
 3. **Análisis de Causalidad**: El instrumento actual proporciona un diagnóstico fotográfico (punto en el tiempo) de la madurez. Se requieren estudios longitudinales futuros para establecer correlaciones causales de largo plazo entre la evolución del Índice General de Madurez ($I_{mat}$) y la reducción de incidentes reales.
 
-## 🧪 Experimentos *(nuevo en v1.0.4)*
+## 🧪 Experimentos *(nuevo en v1.0.4; traducciones al inglés y al español en v1.0.5)*
 
-La carpeta [`experimentos/privacidade-diferencial/`](experimentos/privacidade-diferencial/) contiene el código y los resultados brutos del artículo *"Privacidad diferencial en el análisis de riesgo cibernético individual: utilidad, filtración y protección por persona"* (K. J. O. Santos, PPEE/UnB, 2026). Un generador sintético de telemetría usuario-mes, organizado por los prismas del framework (Psicológico, Organizacional, Diseño) más un prisma Técnico/telemetría, se utiliza para evaluar modelos de riesgo entrenados con privacidad diferencial (diffprivlib, DP-SGD), filtración por inferencia de pertenencia, minimización de datos y privacidad por persona. **Todos los datos son sintéticos**; todos los scripts usan semillas fijas. Consulte el README de la carpeta para reproducirlos.
+La carpeta [`experimentos/privacidad-diferencial/`](experimentos/privacidad-diferencial/) contiene el código y los resultados brutos del artículo *"Privacidad diferencial en el análisis de riesgo cibernético individual: utilidad, filtración y protección por persona"* (K. J. O. Santos, PPEE/UnB, 2026). Un generador sintético de telemetría usuario-mes, organizado por los prismas del framework (Psicológico, Organizacional, Diseño) más un prisma Técnico/telemetría, se utiliza para evaluar modelos de riesgo entrenados con privacidad diferencial (diffprivlib, DP-SGD), filtración por inferencia de pertenencia, minimización de datos y privacidad por persona. **Todos los datos son sintéticos**; todos los scripts usan semillas fijas. Consulte el README de la carpeta para reproducirlos.
+
+Los experimentos están disponibles en tres idiomas, con nombres de archivo, identificadores, comentarios, encabezados de los CSV y etiquetas de las figuras traducidos; todas las versiones producen los mismos números:
+
+| Idioma | Carpeta |
+|---|---|
+| Español | [`experimentos/privacidad-diferencial/`](experimentos/privacidad-diferencial/) |
+| Português (original) | [`experimentos/privacidade-diferencial/`](experimentos/privacidade-diferencial/) |
+| English | [`experiments/differential-privacy/`](experiments/differential-privacy/) |
 
 ## 📌 Cita y Preservación a Largo Plazo
 

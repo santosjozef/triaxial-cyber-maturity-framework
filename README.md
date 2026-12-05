@@ -2,7 +2,7 @@
 
 <p align="left">
   <img alt="Status" src="https://img.shields.io/badge/status-active-2ea44f?style=flat">
-  <img alt="Version" src="https://img.shields.io/badge/version-v1.0.4-blue?style=flat">
+  <img alt="Version" src="https://img.shields.io/badge/version-v1.0.5-blue?style=flat">
   <img alt="License" src="https://img.shields.io/badge/license-academic%20use-lightgrey?style=flat">
   <img alt="Format" src="https://img.shields.io/badge/format-.xlsx-217346?style=flat&logo=microsoftexcel&logoColor=white">
   <a href="https://doi.org/10.5281/zenodo.24830474"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24830474.svg"></a>
@@ -251,17 +251,25 @@ The framework operationalizes, among others, the following models cited in the o
 - **17 human factors in cybersecurity** (Rohan et al., 2021) — underpin the criteria of the Psychological prism.
 - **NIST SP 800-53 Rev. 5** and **LGPD (Law No. 13.709/2018)** — underpin the fourth, Governance prism.
 
-## 🔬 Scientific Rigor, Scope, and Future Work (v1.0.4)
+## 🔬 Scientific Rigor, Scope, and Future Work (v1.0.5)
 
-This framework was designed through a rigorous methodological synthesis of the human-factors-in-cybersecurity literature. As an Open Science project in its initial version (v1.0.4), its scope of application is bounded by the following academic parameters, which are already being addressed on our research roadmap:
+This framework was designed through a rigorous methodological synthesis of the human-factors-in-cybersecurity literature. As an Open Science project in its initial version (v1.0.5), its scope of application is bounded by the following academic parameters, which are already being addressed on our research roadmap:
 
 1. **Weight Validation and Calibration**: The current assignment of weights ($w_i$) reflects the authors' qualitative and theoretical synthesis based on the reviewed literature. Large-scale empirical testing and expert panels (Delphi Method) are planned to refine and statistically calibrate these coefficients.
 2. **Literature Representativeness**: The framework's conceptual foundation prioritized high-relevance, indexed international journals and conferences (predominantly Western in scope). Future expansions will map the cultural and behavioral nuances specific to critical infrastructure in the Global South.
 3. **Causality Analysis**: The current instrument provides a point-in-time snapshot of maturity. Future longitudinal studies are needed to establish long-term causal correlations between the evolution of the Overall Maturity Index ($I_{mat}$) and the reduction of real incidents.
 
-## 🧪 Experiments *(new in v1.0.4)*
+## 🧪 Experiments *(new in v1.0.4; English and Spanish translations in v1.0.5)*
 
-The folder [`experimentos/privacidade-diferencial/`](experimentos/privacidade-diferencial/) holds the code and raw results of the paper *"Differential privacy in individual cyber-risk analysis: utility, leakage, and per-person protection"* (K. J. O. Santos, PPEE/UnB, 2026). A synthetic user-month telemetry generator, organized by the framework's prisms (Psychological, Organizational, Design) plus a Technical/telemetry prism, is used to evaluate risk models trained with differential privacy (diffprivlib, DP-SGD), membership-inference leakage, data minimization, and per-person privacy. **All data are synthetic**; every script uses fixed seeds. See the folder's README for reproduction steps.
+The folder [`experiments/differential-privacy/`](experiments/differential-privacy/) holds the code and raw results of the paper *"Differential privacy in individual cyber-risk analysis: utility, leakage, and per-person protection"* (K. J. O. Santos, PPEE/UnB, 2026). A synthetic user-month telemetry generator, organized by the framework's prisms (Psychological, Organizational, Design) plus a Technical/telemetry prism, is used to evaluate risk models trained with differential privacy (diffprivlib, DP-SGD), membership-inference leakage, data minimization, and per-person privacy. **All data are synthetic**; every script uses fixed seeds. See the folder's README for reproduction steps.
+
+The experiments are available in three languages, with translated file names, identifiers, comments, CSV headers and figure labels; every version produces the same numbers:
+
+| Language | Folder |
+|---|---|
+| English | [`experiments/differential-privacy/`](experiments/differential-privacy/) |
+| Português (original) | [`experimentos/privacidade-diferencial/`](experimentos/privacidade-diferencial/) |
+| Español | [`experimentos/privacidad-diferencial/`](experimentos/privacidad-diferencial/) |
 
 ## 📌 Citing This Work / Long-Term Archival
 

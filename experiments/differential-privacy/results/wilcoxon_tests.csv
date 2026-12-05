@@ -1,0 +1,21 @@
+comparison,metric,mean_a,mean_b,diff,n,p,p_holm
+E1 LR no DP vs LR eps=8.0,AUC-PR,0.2698,0.2652,0.0045,10,0.0098,0.0391
+E1 LR no DP vs LR eps=4.0,AUC-PR,0.2698,0.2384,0.0314,10,0.002,0.0391
+E1 LR no DP vs LR eps=1.0,AUC-PR,0.2698,0.1126,0.1571,10,0.002,0.0391
+E1 LR vs RF private eps=8.0,AUC-PR,0.2652,0.126,0.1392,10,0.002,0.0391
+E1 LR vs NB private eps=8.0,AUC-PR,0.2652,0.149,0.1163,10,0.002,0.0391
+E1 LR vs RF private eps=4.0,AUC-PR,0.2384,0.1261,0.1123,10,0.002,0.0391
+E1 LR vs NB private eps=4.0,AUC-PR,0.2384,0.1469,0.0915,10,0.002,0.0391
+E1b RF 50x6 no DP vs RF 50x6 eps=8,AUC-PR,0.2498,0.126,0.1237,10,0.002,0.0391
+E1b RF 50x6 vs RF 100 no DP,AUC-PR,0.2498,0.2215,0.0283,10,0.002,0.0391
+"E3 d=16 vs d=64, eps=4",auc_roc,0.7744,0.6172,0.1572,10,0.002,0.0391
+"E3 d=16 vs d=64, no DP",auc_roc,0.7926,0.7875,0.0051,10,0.002,0.0391
+"E3 d=16 vs d=64, eps=4",auc_pr,0.2384,0.0828,0.1556,10,0.002,0.0391
+"E3 d=16 vs d=64, no DP",auc_pr,0.2698,0.2621,0.0077,10,0.002,0.0391
+P1 RF eps=inf: random vs grouped,AUC-PR,0.2103,0.1932,0.0171,10,0.0039,0.0391
+P1 RFc eps=inf: random vs grouped,AUC-PR,0.2252,0.225,0.0002,10,0.8457,0.8457
+P1 LR eps=inf: random vs grouped,AUC-PR,0.2286,0.2439,-0.0153,10,0.0039,0.0391
+P1 LR eps=8.0: random vs grouped,AUC-PR,0.2212,0.2372,-0.016,10,0.002,0.0391
+P2 LR eps_p=8: k=1 vs k=12,AUC-PR,0.1206,0.0831,0.0374,10,0.002,0.0391
+P2 LR no DP vs eps_p=8 k=1,AUC-PR,0.2439,0.1206,0.1233,10,0.002,0.0391
+P3 RF no DP vs chance,attack AUC,0.7573,0.5,0.2573,10,0.002,0.0391
