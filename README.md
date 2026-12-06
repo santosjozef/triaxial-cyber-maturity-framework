@@ -2,7 +2,7 @@
 
 <p align="left">
   <img alt="Status" src="https://img.shields.io/badge/status-active-2ea44f?style=flat">
-  <img alt="Version" src="https://img.shields.io/badge/version-v1.0.5-blue?style=flat">
+  <img alt="Version" src="https://img.shields.io/badge/version-v1.0.6-blue?style=flat">
   <img alt="License" src="https://img.shields.io/badge/license-academic%20use-lightgrey?style=flat">
   <img alt="Format" src="https://img.shields.io/badge/format-.xlsx-217346?style=flat&logo=microsoftexcel&logoColor=white">
   <a href="https://doi.org/10.5281/zenodo.24850726"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24850726.svg"></a>
@@ -80,7 +80,9 @@ The workbook has **4 sheets**:
 
 ### 3. `Independent_Assessment` — Independent Multi-Rater Assessment *(new in v1.0.1)*
 
-Each of the 3 raters (co-authors) scores every criterion **independently and before comparing answers** — either for **the same organization** (consensus) or for **three different organizations**, one per rater (comparison; the mode is chosen in `Control_Panel`) — based on real evidence of the process described by the guiding question, and records the observed evidence next to the score. Criteria that cannot be assessed with real evidence are left blank.
+Each of the 3 raters (cybersecurity managers of the assessed organizations) scores every criterion **independently and before comparing answers** — either for **the same organization** (consensus) or for **three different organizations**, one per rater (comparison; the mode is chosen in `Control_Panel`) — based on real evidence of the process described by the guiding question, and records the observed evidence next to the score. Criteria that cannot be assessed with real evidence are left blank.
+
+*Since v1.0.6, the raters are anonymized: their columns are labeled **Cybersecurity Manager A/B/C** (matching Org. A/B/C) instead of their names.*
 
 | Column | Name | Description |
 |---|---|---|
@@ -251,9 +253,9 @@ The framework operationalizes, among others, the following models cited in the o
 - **17 human factors in cybersecurity** (Rohan et al., 2021) — underpin the criteria of the Psychological prism.
 - **NIST SP 800-53 Rev. 5** and **LGPD (Law No. 13.709/2018)** — underpin the fourth, Governance prism.
 
-## 🔬 Scientific Rigor, Scope, and Future Work (v1.0.5)
+## 🔬 Scientific Rigor, Scope, and Future Work (v1.0.6)
 
-This framework was designed through a rigorous methodological synthesis of the human-factors-in-cybersecurity literature. As an Open Science project in its initial version (v1.0.5), its scope of application is bounded by the following academic parameters, which are already being addressed on our research roadmap:
+This framework was designed through a rigorous methodological synthesis of the human-factors-in-cybersecurity literature. As an Open Science project in its initial version (v1.0.6), its scope of application is bounded by the following academic parameters, which are already being addressed on our research roadmap:
 
 1. **Weight Validation and Calibration**: The current assignment of weights ($w_i$) reflects the authors' qualitative and theoretical synthesis based on the reviewed literature. Large-scale empirical testing and expert panels (Delphi Method) are planned to refine and statistically calibrate these coefficients.
 2. **Literature Representativeness**: The framework's conceptual foundation prioritized high-relevance, indexed international journals and conferences (predominantly Western in scope). Future expansions will map the cultural and behavioral nuances specific to critical infrastructure in the Global South.

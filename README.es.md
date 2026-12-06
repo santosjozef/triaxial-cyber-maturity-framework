@@ -2,7 +2,7 @@
 
 <p align="left">
   <img alt="Estado" src="https://img.shields.io/badge/estado-activo-2ea44f?style=flat">
-  <img alt="Versión" src="https://img.shields.io/badge/versión-v1.0.5-blue?style=flat">
+  <img alt="Versión" src="https://img.shields.io/badge/versión-v1.0.6-blue?style=flat">
   <img alt="Licencia" src="https://img.shields.io/badge/licencia-uso%20académico-lightgrey?style=flat">
   <img alt="Formato" src="https://img.shields.io/badge/formato-.xlsx-217346?style=flat&logo=microsoftexcel&logoColor=white">
   <a href="https://doi.org/10.5281/zenodo.24850726"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24850726.svg"></a>
@@ -82,7 +82,9 @@ El libro tiene **4 hojas**:
 
 ### 3. `Independent_Assessment` (**"Evaluación_Independiente"** en la versión ES) — Evaluación Independiente Multievaluador *(nuevo en v1.0.1)*
 
-Cada uno de los 3 evaluadores (coautores) puntúa cada criterio **de forma independiente y antes de comparar las respuestas** — ya sea para **la misma organización** (consenso) o para **tres organizaciones diferentes**, una por evaluador (comparación; el modo se elige en la hoja `Panel_Datos_Reales`) — con base en evidencias reales del proceso descrito por la pregunta orientadora, registrando la evidencia observada junto a la puntuación. Los criterios que no puedan evaluarse con evidencias reales se dejan en blanco.
+Cada uno de los 3 evaluadores (gestores de ciberseguridad de las organizaciones evaluadas) puntúa cada criterio **de forma independiente y antes de comparar las respuestas** — ya sea para **la misma organización** (consenso) o para **tres organizaciones diferentes**, una por evaluador (comparación; el modo se elige en la hoja `Panel_Datos_Reales`) — con base en evidencias reales del proceso descrito por la pregunta orientadora, registrando la evidencia observada junto a la puntuación. Los criterios que no puedan evaluarse con evidencias reales se dejan en blanco.
+
+*Desde la v1.0.6, los evaluadores están anonimizados: sus columnas se rotulan **Gestor de Ciberseguridad A/B/C** (correspondiendo a las Org. A/B/C) en lugar de sus nombres.*
 
 | Columna | Nombre | Descripción |
 |---|---|---|
@@ -253,9 +255,9 @@ El framework operacionaliza, entre otros, los siguientes modelos citados en el a
 - **17 factores humanos en ciberseguridad** (Rohan et al., 2021) — fundamentan los criterios del prisma Psicológico.
 - **NIST SP 800-53 Rev. 5** y **LGPD (Ley n.º 13.709/2018)** — fundamentan el cuarto prisma de Gobernanza.
 
-## 🔬 Rigor Científico, Alcance y Trabajo Futuro (v1.0.5)
+## 🔬 Rigor Científico, Alcance y Trabajo Futuro (v1.0.6)
 
-Este framework fue diseñado siguiendo un proceso metodológico riguroso de síntesis de la literatura sobre factores humanos en ciberseguridad. Como un proyecto científico de código abierto (Open Science) en su versión inicial (v1.0.5), su alcance de aplicación está delimitado por los siguientes parámetros académicos, los cuales ya están siendo abordados en nuestra hoja de ruta de investigación:
+Este framework fue diseñado siguiendo un proceso metodológico riguroso de síntesis de la literatura sobre factores humanos en ciberseguridad. Como un proyecto científico de código abierto (Open Science) en su versión inicial (v1.0.6), su alcance de aplicación está delimitado por los siguientes parámetros académicos, los cuales ya están siendo abordados en nuestra hoja de ruta de investigación:
 
 1. **Validación y Calibración de Pesos**: La asignación actual de pesos ($w_i$) refleja la síntesis cualitativa y teórica de los autores basada en la literatura revisada. Se planean pruebas empíricas a gran escala y paneles de expertos (Método Delphi) para refinar y calibrar estadísticamente estos coeficientes.
 2. **Representatividad de la Literatura**: La base conceptual del framework priorizó revistas y conferencias internacionales indexadas de alta relevancia (predominantemente de alcance occidental). Futuras expansiones mapearán matices culturales y de comportamiento específicos de infraestructuras críticas del Sur Global.
