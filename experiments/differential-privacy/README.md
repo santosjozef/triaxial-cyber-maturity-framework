@@ -3,7 +3,7 @@
 🌐 **Languages:** **English** · [Português](../../experimentos/privacidade-diferencial/README.md) · [Español](../../experimentos/privacidad-diferencial/README.md)
 
 Code and raw results of the paper *Differential privacy in individual cyber-risk analysis:
-utility, leakage, and per-person protection* (K. J. O. Santos, PPEE/UnB, 2026).
+utility, leakage, and per-person protection* ([K. J. O. Santos](https://orcid.org/0009-0008-6594-376X), PPEE/UnB, 2026).
 All data are **synthetic**; no data from real people were used. The generator's coefficients are simulation assumptions.
 
 > This folder is the English translation of [`experimentos/privacidade-diferencial/`](../../experimentos/privacidade-diferencial/)

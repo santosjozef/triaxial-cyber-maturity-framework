@@ -3,7 +3,7 @@
 🌐 **Idiomas:** [English](../../experiments/differential-privacy/README.md) · [Português](../privacidade-diferencial/README.md) · **Español**
 
 Código y resultados brutos del artículo *Privacidad diferencial en el análisis de riesgo cibernético individual:
-utilidad, filtración y protección por persona* (K. J. O. Santos, PPEE/UnB, 2026).
+utilidad, filtración y protección por persona* ([K. J. O. Santos](https://orcid.org/0009-0008-6594-376X), PPEE/UnB, 2026).
 Todos los datos son **sintéticos**; no se utilizaron datos de personas reales. Los coeficientes del generador son supuestos de simulación.
 
 > Esta carpeta es la traducción al español de [`experimentos/privacidade-diferencial/`](../privacidade-diferencial/)

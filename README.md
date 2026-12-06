@@ -17,7 +17,7 @@
 
 **🌐 Read this in another language:** **English** · [Português (BR)](README.pt-BR.md) · [Español](README.es.md)
 
-> **An auditable, quantitative instrument** for measuring cybersecurity maturity through the lens of the human factor, derived from the paper *"Human Factors in Cybersecurity: A Triaxial Analysis from the Psychological, Organizational, and Design Perspectives, with an Extended Governance-Oriented Maturity Assessment Instrument"* (Santos, Silva & Florindo, PPEE/UnB).
+> **An auditable, quantitative instrument** for measuring cybersecurity maturity through the lens of the human factor, derived from the paper *"Human Factors in Cybersecurity: A Triaxial Analysis from the Psychological, Organizational, and Design Perspectives, with an Extended Governance-Oriented Maturity Assessment Instrument"* ([Santos](https://orcid.org/0009-0008-6594-376X), PPEE/UnB).
 
 ---
 
@@ -257,13 +257,13 @@ The framework operationalizes, among others, the following models cited in the o
 
 This framework was designed through a rigorous methodological synthesis of the human-factors-in-cybersecurity literature. As an Open Science project in its initial version (v1.0.6), its scope of application is bounded by the following academic parameters, which are already being addressed on our research roadmap:
 
-1. **Weight Validation and Calibration**: The current assignment of weights ($w_i$) reflects the authors' qualitative and theoretical synthesis based on the reviewed literature. Large-scale empirical testing and expert panels (Delphi Method) are planned to refine and statistically calibrate these coefficients.
+1. **Weight Validation and Calibration**: The current assignment of weights ($w_i$) reflects the author's qualitative and theoretical synthesis based on the reviewed literature. Large-scale empirical testing and expert panels (Delphi Method) are planned to refine and statistically calibrate these coefficients.
 2. **Literature Representativeness**: The framework's conceptual foundation prioritized high-relevance, indexed international journals and conferences (predominantly Western in scope). Future expansions will map the cultural and behavioral nuances specific to critical infrastructure in the Global South.
 3. **Causality Analysis**: The current instrument provides a point-in-time snapshot of maturity. Future longitudinal studies are needed to establish long-term causal correlations between the evolution of the Overall Maturity Index ($I_{mat}$) and the reduction of real incidents.
 
 ## 🧪 Experiments *(new in v1.0.4; English and Spanish translations in v1.0.5)*
 
-The folder [`experiments/differential-privacy/`](experiments/differential-privacy/) holds the code and raw results of the paper *"Differential privacy in individual cyber-risk analysis: utility, leakage, and per-person protection"* (K. J. O. Santos, PPEE/UnB, 2026). A synthetic user-month telemetry generator, organized by the framework's prisms (Psychological, Organizational, Design) plus a Technical/telemetry prism, is used to evaluate risk models trained with differential privacy (diffprivlib, DP-SGD), membership-inference leakage, data minimization, and per-person privacy. **All data are synthetic**; every script uses fixed seeds. See the folder's README for reproduction steps.
+The folder [`experiments/differential-privacy/`](experiments/differential-privacy/) holds the code and raw results of the paper *"Differential privacy in individual cyber-risk analysis: utility, leakage, and per-person protection"* ([K. J. O. Santos](https://orcid.org/0009-0008-6594-376X), PPEE/UnB, 2026). A synthetic user-month telemetry generator, organized by the framework's prisms (Psychological, Organizational, Design) plus a Technical/telemetry prism, is used to evaluate risk models trained with differential privacy (diffprivlib, DP-SGD), membership-inference leakage, data minimization, and per-person privacy. **All data are synthetic**; every script uses fixed seeds. See the folder's README for reproduction steps.
 
 The experiments are available in three languages, with translated file names, identifiers, comments, CSV headers and figure labels; every version produces the same numbers:
 
@@ -285,7 +285,8 @@ This repository is versioned and permanently archived on **[Zenodo](https://zeno
 
 ```bibtex
 @software{santos_triaxial_framework,
-  author    = {Santos, Karol Jozef Oliveira and Silva, Daniel Alves da and Florindo, Luiz Gustavo Marques},
+  author    = {Santos, Karol Jozef Oliveira},
+  orcid     = {0009-0008-6594-376X},
   title     = {{Triaxial Cybersecurity Maturity Framework}},
   doi       = {10.5281/zenodo.24908744},
   url       = {https://doi.org/10.5281/zenodo.24908744}
@@ -295,5 +296,5 @@ This repository is versioned and permanently archived on **[Zenodo](https://zeno
 ---
 
 <p align="center">
-  <sub>Based on Santos, K. J. O.; Silva, D. A.; Florindo, L. G. M. — Professional Graduate Program in Electrical Engineering (PPEE), University of Brasília (UnB).</sub>
+  <sub>Based on <a href="https://orcid.org/0009-0008-6594-376X">Santos, K. J. O.</a> — Professional Graduate Program in Electrical Engineering (PPEE), University of Brasília (UnB).</sub>
 </p>

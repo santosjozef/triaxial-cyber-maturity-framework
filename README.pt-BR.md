@@ -17,7 +17,7 @@
 
 **🌐 Leia em outro idioma:** [English](README.md) · **Português (BR)** · [Español](README.es.md)
 
-> **Instrumento auditável e quantitativo** para medir a maturidade de cibersegurança sob a ótica do fator humano, derivado do artigo *"Human Factors in Cybersecurity: A Triaxial Analysis from the Psychological, Organizational, and Design Perspectives, with an Extended Governance-Oriented Maturity Assessment Instrument"* (Santos, Silva & Florindo, PPEE/UnB).
+> **Instrumento auditável e quantitativo** para medir a maturidade de cibersegurança sob a ótica do fator humano, derivado do artigo *"Human Factors in Cybersecurity: A Triaxial Analysis from the Psychological, Organizational, and Design Perspectives, with an Extended Governance-Oriented Maturity Assessment Instrument"* ([Santos](https://orcid.org/0009-0008-6594-376X), PPEE/UnB).
 
 ---
 
@@ -259,13 +259,13 @@ O framework opera­cionaliza, entre outros, os seguintes modelos citados no arti
 
 Este framework foi projetado seguindo um processo metodológico rigoroso de síntese da literatura de fatores humanos em cibersegurança. Como um projeto científico de código aberto (Open Science) em sua versão inicial (v1.0.6), seu escopo de aplicação está delimitado pelos seguintes parâmetros acadêmicos, os quais já estão sendo endereçados em nosso roadmap de pesquisa:
 
-1. **Validação e Calibração de Pesos**: A atribuição atual de pesos ($w_i$) reflete a síntese qualitativa e teórica dos autores baseada na literatura revisada. Testes empíricos em larga escala e painéis de especialistas (Método Delphi) estão planejados para refinamento e calibração estatística desses coeficientes.
+1. **Validação e Calibração de Pesos**: A atribuição atual de pesos ($w_i$) reflete a síntese qualitativa e teórica do autor baseada na literatura revisada. Testes empíricos em larga escala e painéis de especialistas (Método Delphi) estão planejados para refinamento e calibração estatística desses coeficientes.
 2. **Representatividade da Literatura**: A base conceitual do framework priorizou periódicos e conferências internacionais indexadas de alta relevância (predominantemente de escopo ocidental). Expansões futuras mapearão nuances culturais e comportamentais específicas de infraestruturas críticas do Sul Global.
 3. **Análise de Causalidade**: O instrumento atual fornece um diagnóstico fotográfico (ponto no tempo) da maturidade. Estudos longitudinais futuros são necessários para estabelecer correlações causais de longo prazo entre a evolução do Índice Geral de Maturidade ($I_{mat}$) e a redução de incidentes reais.
 
 ## 🧪 Experimentos *(novo na v1.0.4; traduções para inglês e espanhol na v1.0.5)*
 
-A pasta [`experimentos/privacidade-diferencial/`](experimentos/privacidade-diferencial/) reúne o código e os resultados brutos do artigo *"Privacidade diferencial na análise de risco cibernético individual: utilidade, vazamento e proteção por pessoa"* (K. J. O. Santos, PPEE/UnB, 2026). Um gerador sintético de telemetria usuário-mês, organizado pelos prismas do framework (Psicológico, Organizacional, Design) e por um prisma Técnico/telemetria, é usado para avaliar modelos de risco treinados com privacidade diferencial (diffprivlib, DP-SGD), vazamento por inferência de pertencimento, minimização de dados e privacidade por pessoa. **Todos os dados são sintéticos**; todos os scripts usam sementes fixas. Veja o README da pasta para reproduzir.
+A pasta [`experimentos/privacidade-diferencial/`](experimentos/privacidade-diferencial/) reúne o código e os resultados brutos do artigo *"Privacidade diferencial na análise de risco cibernético individual: utilidade, vazamento e proteção por pessoa"* ([K. J. O. Santos](https://orcid.org/0009-0008-6594-376X), PPEE/UnB, 2026). Um gerador sintético de telemetria usuário-mês, organizado pelos prismas do framework (Psicológico, Organizacional, Design) e por um prisma Técnico/telemetria, é usado para avaliar modelos de risco treinados com privacidade diferencial (diffprivlib, DP-SGD), vazamento por inferência de pertencimento, minimização de dados e privacidade por pessoa. **Todos os dados são sintéticos**; todos os scripts usam sementes fixas. Veja o README da pasta para reproduzir.
 
 Os experimentos estão disponíveis em três idiomas, com nomes de arquivos, identificadores, comentários, cabeçalhos dos CSVs e rótulos das figuras traduzidos; todas as versões produzem os mesmos números:
 
@@ -287,7 +287,8 @@ Este repositório é versionado e arquivado permanentemente no **[Zenodo](https:
 
 ```bibtex
 @software{santos_triaxial_framework,
-  author    = {Santos, Karol Jozef Oliveira and Silva, Daniel Alves da and Florindo, Luiz Gustavo Marques},
+  author    = {Santos, Karol Jozef Oliveira},
+  orcid     = {0009-0008-6594-376X},
   title     = {{Triaxial Cybersecurity Maturity Framework}},
   doi       = {10.5281/zenodo.24908744},
   url       = {https://doi.org/10.5281/zenodo.24908744}
@@ -297,5 +298,5 @@ Este repositório é versionado e arquivado permanentemente no **[Zenodo](https:
 ---
 
 <p align="center">
-  <sub>Baseado em Santos, K. J. O.; Silva, D. A.; Florindo, L. G. M. — Programa de Pós-Graduação Profissional em Engenharia Elétrica (PPEE), Universidade de Brasília (UnB).</sub>
+  <sub>Baseado em <a href="https://orcid.org/0009-0008-6594-376X">Santos, K. J. O.</a> — Programa de Pós-Graduação Profissional em Engenharia Elétrica (PPEE), Universidade de Brasília (UnB).</sub>
 </p>

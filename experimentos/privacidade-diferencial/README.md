@@ -3,7 +3,7 @@
 🌐 **Idiomas:** [English](../../experiments/differential-privacy/README.md) · **Português** · [Español](../privacidad-diferencial/README.md)
 
 Código e resultados brutos do artigo *Privacidade diferencial na análise de risco cibernético individual:
-utilidade, vazamento e proteção por pessoa* (K. J. O. Santos, PPEE/UnB, 2026).
+utilidade, vazamento e proteção por pessoa* ([K. J. O. Santos](https://orcid.org/0009-0008-6594-376X), PPEE/UnB, 2026).
 Todos os dados são **sintéticos**; nenhum dado de pessoas reais foi usado. Os coeficientes do gerador são premissas de simulação.
 
 ## Relação com o Framework Triaxial
