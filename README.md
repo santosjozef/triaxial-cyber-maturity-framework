@@ -5,7 +5,7 @@
   <img alt="Version" src="https://img.shields.io/badge/version-v1.0.6-blue?style=flat">
   <img alt="License" src="https://img.shields.io/badge/license-academic%20use-lightgrey?style=flat">
   <img alt="Format" src="https://img.shields.io/badge/format-.xlsx-217346?style=flat&logo=microsoftexcel&logoColor=white">
-  <a href="https://doi.org/10.5281/zenodo.24850726"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24850726.svg"></a>
+  <a href="https://doi.org/10.5281/zenodo.24908744"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24908744.svg"></a>
 </p>
 
 <p align="left">
@@ -277,9 +277,9 @@ The experiments are available in three languages, with translated file names, id
 
 This repository is versioned and permanently archived on **[Zenodo](https://zenodo.org)** (free, CERN-backed), which mints a stable **DOI** for every release — unlike a plain GitHub link, a DOI cannot be moved, renamed, or deleted, making it the appropriate reference for a paper's methodology section.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24850726.svg)](https://doi.org/10.5281/zenodo.24850726)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24908744.svg)](https://doi.org/10.5281/zenodo.24908744)
 
-> **DOI:** [10.5281/zenodo.24850726](https://doi.org/10.5281/zenodo.24850726)
+> **DOI:** [10.5281/zenodo.24908744](https://doi.org/10.5281/zenodo.24908744)
 
 **BibTeX:**
 
@@ -287,8 +287,8 @@ This repository is versioned and permanently archived on **[Zenodo](https://zeno
 @software{santos_triaxial_framework,
   author    = {Santos, Karol Jozef Oliveira and Silva, Daniel Alves da and Florindo, Luiz Gustavo Marques},
   title     = {{Triaxial Cybersecurity Maturity Framework}},
-  doi       = {10.5281/zenodo.24850726},
-  url       = {https://doi.org/10.5281/zenodo.24850726}
+  doi       = {10.5281/zenodo.24908744},
+  url       = {https://doi.org/10.5281/zenodo.24908744}
 }
 ```
 
