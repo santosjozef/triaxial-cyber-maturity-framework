@@ -2,7 +2,7 @@
 
 <p align="left">
   <img alt="Estado" src="https://img.shields.io/badge/estado-activo-2ea44f?style=flat">
-  <img alt="Versión" src="https://img.shields.io/badge/versión-v1.0.7-blue?style=flat">
+  <img alt="Versión" src="https://img.shields.io/badge/versión-v1.0.8-blue?style=flat">
   <img alt="Licencia" src="https://img.shields.io/badge/licencia-uso%20académico-lightgrey?style=flat">
   <img alt="Formato" src="https://img.shields.io/badge/formato-.xlsx-217346?style=flat&logo=microsoftexcel&logoColor=white">
   <a href="https://doi.org/10.5281/zenodo.24909088"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24909088.svg"></a>
@@ -255,9 +255,9 @@ El framework operacionaliza, entre otros, los siguientes modelos citados en el a
 - **17 factores humanos en ciberseguridad** (Rohan et al., 2021) — fundamentan los criterios del prisma Psicológico.
 - **NIST SP 800-53 Rev. 5** y **LGPD (Ley n.º 13.709/2018)** — fundamentan el cuarto prisma de Gobernanza.
 
-## 🔬 Rigor Científico, Alcance y Trabajo Futuro (v1.0.7)
+## 🔬 Rigor Científico, Alcance y Trabajo Futuro (v1.0.8)
 
-Este framework fue diseñado siguiendo un proceso metodológico riguroso de síntesis de la literatura sobre factores humanos en ciberseguridad. Como un proyecto científico de código abierto (Open Science) en su versión inicial (v1.0.7), su alcance de aplicación está delimitado por los siguientes parámetros académicos, los cuales ya están siendo abordados en nuestra hoja de ruta de investigación:
+Este framework fue diseñado siguiendo un proceso metodológico riguroso de síntesis de la literatura sobre factores humanos en ciberseguridad. Como un proyecto científico de código abierto (Open Science) en su versión inicial (v1.0.8), su alcance de aplicación está delimitado por los siguientes parámetros académicos, los cuales ya están siendo abordados en nuestra hoja de ruta de investigación:
 
 1. **Validación y Calibración de Pesos**: La asignación actual de pesos ($w_i$) refleja la síntesis cualitativa y teórica del autor basada en la literatura revisada. Se planean pruebas empíricas a gran escala y paneles de expertos (Método Delphi) para refinar y calibrar estadísticamente estos coeficientes.
 2. **Representatividad de la Literatura**: La base conceptual del framework priorizó revistas y conferencias internacionales indexadas de alta relevancia (predominantemente de alcance occidental). Futuras expansiones mapearán matices culturales y de comportamiento específicos de infraestructuras críticas del Sur Global.
@@ -274,6 +274,27 @@ Los experimentos están disponibles en tres idiomas, con nombres de archivo, ide
 | Español | [`experimentos/privacidad-diferencial/`](experimentos/privacidad-diferencial/) |
 | Português (original) | [`experimentos/privacidade-diferencial/`](experimentos/privacidade-diferencial/) |
 | English | [`experiments/differential-privacy/`](experiments/differential-privacy/) |
+
+### CAMoS 2027: privacidad por persona en datos longitudinales *(nuevo en v1.0.8)*
+
+La subcarpeta `camos-2027/` contiene los experimentos añadidos en la versión del artículo enviada al **CAMoS 2027**, *"Protecting the Person, not the Record: Differential Privacy for Longitudinal Human-Risk Analytics"* ([K. J. O. Santos](https://orcid.org/0009-0008-6594-376X), D. A. da Silva y L. G. M. Florindo, PPEE/UnB, 2027). Reutilizan el generador de la carpeta padre en paneles sintéticos de 4.000 usuarios × 12 meses, con 30 semillas, Wilcoxon pareado y corrección de Holm, y muestran que un presupuesto de privacidad declarado por registro puede ocultar una garantía mucho más débil por persona: agregando los registros de cada persona, un ataque de pertenencia identifica el 14,3% de los miembros de un bosque aleatorio sin PD con un 1% de falsos positivos; la perturbación de la función objetivo retiene el 58% del AUC-PR sin PD con un presupuesto por persona ε_p = 8; y el DP-SGD a nivel de usuario retiene el 78% con ε_p = 1 y el 87% con ε_p = 8. La unidad de privacidad, el mecanismo y la contabilidad del presupuesto a lo largo de los reentrenamientos son, por tanto, decisiones de diseño que deben registrarse en la EIPD — un insumo directo para el prisma de Gobernanza del framework.
+
+| Idioma | Carpeta |
+|---|---|
+| Español | [`experimentos/privacidad-diferencial/camos-2027/`](experimentos/privacidad-diferencial/camos-2027/) |
+| Português | [`experimentos/privacidade-diferencial/camos-2027/`](experimentos/privacidade-diferencial/camos-2027/) |
+| English | [`experiments/differential-privacy/camos-2027/`](experiments/differential-privacy/camos-2027/) |
+
+Árbol de los experimentos:
+
+```text
+experimentos/privacidad-diferencial/     # artículo anterior (2026): generador, e1–e7, p1–p3
+└── camos-2027/                          # artículo CAMoS 2027: R30, L1, L2, C1, S, A + estadística y figuras
+experimentos/privacidade-diferencial/    # versión en portugués (misma estructura)
+└── camos-2027/
+experiments/differential-privacy/        # versión en inglés (misma estructura)
+└── camos-2027/
+```
 
 ## 📌 Cita y Preservación a Largo Plazo
 

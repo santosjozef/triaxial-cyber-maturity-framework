@@ -50,3 +50,9 @@ The `figures/` folder is generated and not versioned.
 | `resultados/` | `results/` |
 | model `RL` (regressão logística) | `LR` (logistic regression) |
 | `sem PD` | `no DP` |
+## CAMoS 2027 experiments
+
+The [`camos-2027/`](camos-2027/) subfolder holds the experiments added in the version of the paper submitted to
+CAMoS 2027 (30 seeds, user-level DP-SGD, calibrated membership attack). It reuses this folder's generator and
+functions; see the [subfolder's README](camos-2027/README.md).
+

@@ -2,7 +2,7 @@
 
 <p align="left">
   <img alt="Status" src="https://img.shields.io/badge/status-active-2ea44f?style=flat">
-  <img alt="Version" src="https://img.shields.io/badge/version-v1.0.7-blue?style=flat">
+  <img alt="Version" src="https://img.shields.io/badge/version-v1.0.8-blue?style=flat">
   <img alt="License" src="https://img.shields.io/badge/license-academic%20use-lightgrey?style=flat">
   <img alt="Format" src="https://img.shields.io/badge/format-.xlsx-217346?style=flat&logo=microsoftexcel&logoColor=white">
   <a href="https://doi.org/10.5281/zenodo.24909088"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24909088.svg"></a>
@@ -253,9 +253,9 @@ The framework operationalizes, among others, the following models cited in the o
 - **17 human factors in cybersecurity** (Rohan et al., 2021) — underpin the criteria of the Psychological prism.
 - **NIST SP 800-53 Rev. 5** and **LGPD (Law No. 13.709/2018)** — underpin the fourth, Governance prism.
 
-## 🔬 Scientific Rigor, Scope, and Future Work (v1.0.7)
+## 🔬 Scientific Rigor, Scope, and Future Work (v1.0.8)
 
-This framework was designed through a rigorous methodological synthesis of the human-factors-in-cybersecurity literature. As an Open Science project in its initial version (v1.0.7), its scope of application is bounded by the following academic parameters, which are already being addressed on our research roadmap:
+This framework was designed through a rigorous methodological synthesis of the human-factors-in-cybersecurity literature. As an Open Science project in its initial version (v1.0.8), its scope of application is bounded by the following academic parameters, which are already being addressed on our research roadmap:
 
 1. **Weight Validation and Calibration**: The current assignment of weights ($w_i$) reflects the author's qualitative and theoretical synthesis based on the reviewed literature. Large-scale empirical testing and expert panels (Delphi Method) are planned to refine and statistically calibrate these coefficients.
 2. **Literature Representativeness**: The framework's conceptual foundation prioritized high-relevance, indexed international journals and conferences (predominantly Western in scope). Future expansions will map the cultural and behavioral nuances specific to critical infrastructure in the Global South.
@@ -272,6 +272,27 @@ The experiments are available in three languages, with translated file names, id
 | English | [`experiments/differential-privacy/`](experiments/differential-privacy/) |
 | Português (original) | [`experimentos/privacidade-diferencial/`](experimentos/privacidade-diferencial/) |
 | Español | [`experimentos/privacidad-diferencial/`](experimentos/privacidad-diferencial/) |
+
+### CAMoS 2027: per-person privacy in longitudinal data *(new in v1.0.8)*
+
+The `camos-2027/` subfolder holds the experiments added in the version of the paper submitted to **CAMoS 2027**, *"Protecting the Person, not the Record: Differential Privacy for Longitudinal Human-Risk Analytics"* ([K. J. O. Santos](https://orcid.org/0009-0008-6594-376X), D. A. da Silva and L. G. M. Florindo, PPEE/UnB, 2027). They reuse the parent folder's generator on synthetic panels of 4,000 users × 12 months, with 30 seeds, paired Wilcoxon tests and Holm correction, and show that a privacy budget reported per record can hide a much weaker guarantee per person: pooling a person's records, a membership attack identifies 14.3% of a non-private random forest's members at a 1% false-positive rate; objective perturbation retains 58% of non-private AUC-PR at a per-person budget ε_p = 8; and user-level DP-SGD retains 78% at ε_p = 1 and 87% at ε_p = 8. The unit of privacy, the mechanism and the budget accounting across retraining cycles are therefore design decisions to be recorded in the DPIA — a direct input to the framework's Governance prism.
+
+| Language | Folder |
+|---|---|
+| English | [`experiments/differential-privacy/camos-2027/`](experiments/differential-privacy/camos-2027/) |
+| Português | [`experimentos/privacidade-diferencial/camos-2027/`](experimentos/privacidade-diferencial/camos-2027/) |
+| Español | [`experimentos/privacidad-diferencial/camos-2027/`](experimentos/privacidad-diferencial/camos-2027/) |
+
+Experiment tree:
+
+```text
+experiments/differential-privacy/        # earlier paper (2026): generator, e1–e7, p1–p3
+└── camos-2027/                          # CAMoS 2027 paper: R30, L1, L2, C1, S, A + statistics and figures
+experimentos/privacidade-diferencial/    # Portuguese version (same layout)
+└── camos-2027/
+experimentos/privacidad-diferencial/     # Spanish version (same layout)
+└── camos-2027/
+```
 
 ## 📌 Citing This Work / Long-Term Archival
 

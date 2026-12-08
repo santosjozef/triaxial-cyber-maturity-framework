@@ -50,3 +50,9 @@ La carpeta `figuras/` se genera y no se versiona.
 | `figuras.py` / `figuras_en.py`, `figuras_final.py`, `figura_slide.py` | `figuras.py`, `figuras_final.py`, `figura_diapositiva.py` |
 | `testes_wilcoxon.csv` | `pruebas_wilcoxon.csv` |
 | `sem PD` | `sin PD` |
+## Experimentos del CAMoS 2027
+
+La subcarpeta [`camos-2027/`](camos-2027/) contiene los experimentos añadidos en la versión del artículo enviada al
+CAMoS 2027 (30 semillas, DP-SGD a nivel de usuario, ataque de pertenencia calibrado). Reutiliza el generador y las
+funciones de esta carpeta; consulte el [README de la subcarpeta](camos-2027/README.md).
+

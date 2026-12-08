@@ -2,7 +2,7 @@
 
 <p align="left">
   <img alt="Status" src="https://img.shields.io/badge/status-ativo-2ea44f?style=flat">
-  <img alt="Versão" src="https://img.shields.io/badge/versão-v1.0.7-blue?style=flat">
+  <img alt="Versão" src="https://img.shields.io/badge/versão-v1.0.8-blue?style=flat">
   <img alt="Licença" src="https://img.shields.io/badge/licença-uso%20acadêmico-lightgrey?style=flat">
   <img alt="Formato" src="https://img.shields.io/badge/formato-.xlsx-217346?style=flat&logo=microsoftexcel&logoColor=white">
   <a href="https://doi.org/10.5281/zenodo.24909088"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.24909088.svg"></a>
@@ -255,9 +255,9 @@ O framework opera­cionaliza, entre outros, os seguintes modelos citados no arti
 - **17 fatores humanos em cibersegurança** (Rohan et al., 2021) — fundamentam os critérios do prisma Psicológico.
 - **NIST SP 800-53 Rev. 5** e **LGPD (Lei nº 13.709/2018)** — fundamentam o quarto prisma de Governança.
 
-## 🔬 Rigor Científico, Escopo e Trabalhos Futuros (v1.0.7)
+## 🔬 Rigor Científico, Escopo e Trabalhos Futuros (v1.0.8)
 
-Este framework foi projetado seguindo um processo metodológico rigoroso de síntese da literatura de fatores humanos em cibersegurança. Como um projeto científico de código aberto (Open Science) em sua versão inicial (v1.0.7), seu escopo de aplicação está delimitado pelos seguintes parâmetros acadêmicos, os quais já estão sendo endereçados em nosso roadmap de pesquisa:
+Este framework foi projetado seguindo um processo metodológico rigoroso de síntese da literatura de fatores humanos em cibersegurança. Como um projeto científico de código aberto (Open Science) em sua versão inicial (v1.0.8), seu escopo de aplicação está delimitado pelos seguintes parâmetros acadêmicos, os quais já estão sendo endereçados em nosso roadmap de pesquisa:
 
 1. **Validação e Calibração de Pesos**: A atribuição atual de pesos ($w_i$) reflete a síntese qualitativa e teórica do autor baseada na literatura revisada. Testes empíricos em larga escala e painéis de especialistas (Método Delphi) estão planejados para refinamento e calibração estatística desses coeficientes.
 2. **Representatividade da Literatura**: A base conceitual do framework priorizou periódicos e conferências internacionais indexadas de alta relevância (predominantemente de escopo ocidental). Expansões futuras mapearão nuances culturais e comportamentais específicas de infraestruturas críticas do Sul Global.
@@ -274,6 +274,27 @@ Os experimentos estão disponíveis em três idiomas, com nomes de arquivos, ide
 | Português (original) | [`experimentos/privacidade-diferencial/`](experimentos/privacidade-diferencial/) |
 | English | [`experiments/differential-privacy/`](experiments/differential-privacy/) |
 | Español | [`experimentos/privacidad-diferencial/`](experimentos/privacidad-diferencial/) |
+
+### CAMoS 2027: privacidade por pessoa em dados longitudinais *(novo na v1.0.8)*
+
+A subpasta `camos-2027/` reúne os experimentos acrescentados na versão do artigo submetida ao **CAMoS 2027**, *"Privado por Pessoa, não por Registro: DP-SGD no Nível do Usuário para Detecção de Risco de Ataques de Identidade"* ([K. J. O. Santos](https://orcid.org/0009-0008-6594-376X), D. A. da Silva e L. G. M. Florindo, PPEE/UnB, 2027). Eles reutilizam o gerador da pasta-pai em painéis sintéticos de 4.000 usuários × 12 meses, com 30 sementes, Wilcoxon pareado e correção de Holm, e mostram que um orçamento de privacidade declarado por registro pode esconder uma garantia muito mais fraca por pessoa: agregando os registros de cada pessoa, um ataque de pertencimento identifica 14,3% dos membros de uma floresta aleatória sem PD a 1% de falsos positivos; a perturbação da função objetivo retém 58% da AUC-PR sem PD com orçamento por pessoa ε_p = 8; e o DP-SGD no nível do usuário retém 78% com ε_p = 1 e 87% com ε_p = 8. A unidade de privacidade, o mecanismo e a contabilização do orçamento ao longo dos retreinamentos são, portanto, decisões de projeto a registrar no RIPD — insumo direto para o prisma de Governança do framework.
+
+| Idioma | Pasta |
+|---|---|
+| Português | [`experimentos/privacidade-diferencial/camos-2027/`](experimentos/privacidade-diferencial/camos-2027/) |
+| English | [`experiments/differential-privacy/camos-2027/`](experiments/differential-privacy/camos-2027/) |
+| Español | [`experimentos/privacidad-diferencial/camos-2027/`](experimentos/privacidad-diferencial/camos-2027/) |
+
+Árvore dos experimentos:
+
+```text
+experimentos/privacidade-diferencial/    # artigo anterior (2026): gerador, e1–e7, p1–p3
+└── camos-2027/                          # artigo CAMoS 2027: R30, L1, L2, C1, S, A + estatística e figuras
+experiments/differential-privacy/        # versão em inglês (mesma estrutura)
+└── camos-2027/
+experimentos/privacidad-diferencial/     # versão em espanhol (mesma estrutura)
+└── camos-2027/
+```
 
 ## 📌 Citação e Preservação de Longo Prazo
 

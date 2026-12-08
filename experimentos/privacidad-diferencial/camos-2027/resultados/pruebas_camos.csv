@@ -1,0 +1,20 @@
+comparacion,media_a,media_b,de_a,de_b,n,p,p_holm
+división RF: aleatoria vs agrupada,0.2098,0.189,0.0199,0.0253,30,0.0,0.0
+división RFc: aleatoria vs agrupada,0.2284,0.2176,0.0216,0.0226,30,0.0032,0.0129
+división RL: aleatoria vs agrupada,0.2331,0.2368,0.0238,0.0257,30,0.2449,0.3412
+PFO C=1 eps_p=8: k=1 vs k=12,0.1375,0.0935,0.0265,0.0175,30,0.0,0.0
+PFO eps_p=4 k=1: C=0.03 vs C=1,0.1371,0.0813,0.0327,0.0164,30,0.0,0.0
+PFO eps_p=8: mejor C=0.03 k=3 vs C=1 k=1,0.1841,0.1375,0.0273,0.0265,30,0.0,0.0
+eps_p=1.0: DP-SGD por usuario RL vs mejor PFO (C=0.03),0.1845,0.0673,0.0193,0.0207,30,0.0,0.0
+eps_p=4.0: DP-SGD por usuario RL vs mejor PFO (C=0.03),0.2051,0.1371,0.0222,0.0327,30,0.0,0.0
+eps_p=8.0: DP-SGD por usuario RL vs mejor PFO (C=0.03),0.2066,0.1841,0.0227,0.0273,30,0.0,0.0001
+eps_p=8 RL: DP-SGD por usuario vs un mes,0.2066,0.1593,0.0227,0.0252,30,0.0,0.0
+eps_p=1 por usuario: RL vs MLP,0.1845,0.1574,0.0193,0.0208,30,0.0,0.0
+eps_p=8 por usuario: MLP vs RL,0.2174,0.2066,0.0251,0.0227,30,0.0,0.0001
+pertenencia por persona RF sin PD vs azar (pérdida media),0.7571,0.5,0.0062,0.0,30,0.0,0.0
+"pertenencia calibrada RF, sin PD vs azar",0.8247,0.5,0.0074,0.0,30,0.0,0.0
+"pertenencia calibrada RL, sin PD vs azar",0.5139,0.5,0.0101,0.0,30,0.0,0.0
+"pertenencia calibrada RL, eps_r=8, 12 meses (eps_p=96) vs azar",0.5113,0.5,0.0107,0.0,30,0.0,0.0
+"pertenencia calibrada RL, eps_p=8, un mes vs azar",0.5025,0.5,0.0091,0.0,30,0.1706,0.3412
+transversal eps=1: RL DP-SGD vs RL perturbación de la función objetivo,0.2281,0.1126,0.0167,0.0291,10,0.002,0.0098
+transversal eps=1: MLP DP-SGD vs RL DP-SGD,0.237,0.2281,0.0157,0.0167,10,0.0488,0.1465

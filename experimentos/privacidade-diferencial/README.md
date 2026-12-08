@@ -35,3 +35,9 @@ Execute todos os comandos **dentro desta pasta** (`experimentos/privacidade-dife
 
 `figuras.py` e `figuras_en.py` geram as figuras das versões anteriores (rótulos em português e inglês), em
 `figuras/pt/` e `figuras/en/`. A pasta `figuras/` é gerada e não é versionada.
+
+## Experimentos do CAMoS 2027
+
+A subpasta [`camos-2027/`](camos-2027/) reúne os experimentos acrescentados na versão do artigo submetida ao
+CAMoS 2027 (30 sementes, DP-SGD no nível do usuário, ataque de pertencimento calibrado). Ela reutiliza o gerador e as
+funções desta pasta; veja o [README da subpasta](camos-2027/README.md).
